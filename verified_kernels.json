@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-20T06:38:03Z",
+  "updated_at": "2026-12-05T20:01:15Z",
   "platforms": {
     "win32-x64": {
       "approved": {
@@ -19,7 +19,9 @@
         "download_url": "https://github.com/pocchian/fingerprint-chromium-arm-mac/releases/download/v1.0.0/ungoogled-chromium_152.0.7977.82-1.1_arm64-macos-adhoc.dmg",
         "sha256": ""
       },
-      "blocked": []
+      "blocked": [
+        "158.0.8127.88-1.1"
+      ]
     },
     "darwin-x86_64": {
       "approved": {
